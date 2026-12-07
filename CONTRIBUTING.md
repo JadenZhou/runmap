@@ -15,10 +15,11 @@ npm run dev             # API on :3001, app on http://localhost:5173
    `feat: sport picker for run and ride`, `fix: route doubles back at waypoints`.
 4. **Open a pull request** with `Closes #<issue>` in the description. Fill in the
    template and add screenshots for anything visible.
-5. **Review, then CI.** `main` is protected: nobody pushes to it directly, and both CI
-   checks must pass. Approvals aren't required, since the project is maintained by
-   one person. Instead, run `/code-review` on every code PR and fix what it finds
-   before merging.
+5. **Review, then CI.** `main` is protected: nobody pushes to it directly, both CI
+   checks must pass, and every PR needs one approval from someone other than its
+   author. Run `/code-review` on code PRs and fix what it finds, then request a
+   review from the other maintainer. Pushing new commits dismisses an earlier
+   approval, so ask for another review after changes.
 6. **Squash-merge** and delete the branch.
 
 Keep PRs small: one feature or one fix each.
